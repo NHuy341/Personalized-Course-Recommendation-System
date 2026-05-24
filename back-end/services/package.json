@@ -1,0 +1,18 @@
+{
+  "name": "microservices",
+  "version": "1.0.0",
+  "description": "Microservices setup scripts",
+  "scripts": {
+    "install-all": "npm install --prefix api-gateway && npm install --prefix auth-service && npm install --prefix user-service && npm install --prefix course-service && npm install --prefix lesson-service && npm install --prefix metadata-service",
+    "start:gateway": "cd api-gateway && npm run dev",
+    "start:auth": "cd auth-service && npm run dev",
+    "start:user": "cd user-service && npm run dev",
+    "start:course": "cd course-service && npm run dev",
+    "start:lesson": "cd lesson-service && npm run dev",
+    "start:metadata": "cd metadata-service && npm run dev"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
+
